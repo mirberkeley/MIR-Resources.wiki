@@ -1,0 +1,49 @@
+Welcome to the MIR-Resources wiki!
+
+# MIR Overview
+[The Big MAT Book: Courseware for Audio & Multimedia Engineering](http://heaveneverywhere.com/TheBigMATBook)
+Course slides, readings and code examples from a 10-week MIR course taught at UCSB by Stephen Travis Pope.
+
+[Music Information Retrieval: Recent Developments and Applications](http://www.cp.jku.at/people/schedl/Research/Publications/pdf/schedl_fntir_2014.pdf)
+by Schedl,  Gomez and Urbano published in Foundations and Trends in Information Retrieval September 2014
+
+[The State of the Art Ten Years After a State of the Art: Future Research in Music Information Retrieval](http://www.tandfonline.com/doi/abs/10.1080/09298215.2014.894533#.VLqSdWTF_Vk)
+by Bob Sturm
+
+[Content-Based Music Information Retrieval: Current Directions and Future Challenges](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=4472077&tag=1&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D4472077%26tag%3D1)
+by Casey, M.A. et al
+
+[Roadmap for Music Information ReSearch]
+(http://www.mires.cc/files/MIRES_Roadmap_ver_1.0.0.pdf)
+by Xavier Serra et al.
+
+# MIR Tutorial
+[Music Information Retrieval: A Tutorial and Review](https://www.cs.cmu.edu/~pmuthuku/mlsp_page/lectures/Music_retr_tutorial.pdf)
+by Nicola Orio
+
+[Music Information Retrieval]
+(http://www.music.mcgill.ca/~ich/classes/mumt611_06/downie_mir_arist37.pdf)
+By J. Stephen Downie
+
+# MIR WEB HUBs
+[Teaching Music Information Retrieval]
+(http://teachingmir.wikispaces.com)
+Centralized resources for teaching Music Information Retrieval
+
+[Music Information Retrieval]
+(wiki.schindler.eu.com)
+Collaborative platform and knowledge base.
+
+
+#Online Tempo Estimation
+[aubio]
+(http://aubio.org)
+
+[BTrack]
+(https://github.com/adamstark/BTrack)
+Max external, Python module and Vamp plugin
+
+[IBT]
+(http://smc.inescporto.pt/technologies/ibt/)
+Real-time system for tempo induction and beat tracking (C++)
+Max and PD externals, Sonic Visualizer Vamp plugin
