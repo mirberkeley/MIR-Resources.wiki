@@ -34,6 +34,26 @@ Centralized resources for teaching Music Information Retrieval
 (wiki.schindler.eu.com)
 Collaborative platform and knowledge base.
 
+#Software Tools
+##Python
+[music21]
+(http://web.mit.edu/music21/)
+Object-oriented computational musicology tool building on preexisting frameworks like Humdrum, MusicXML, MuseData, MIDI, and Lilypond.
+
+[Bregman Audio-Visual Information Toolbox] 
+(http://digitalmusics.dartmouth.edu/bregman/)
+
+[audioLab] 
+(https://pypi.python.org/pypi/scikits.audiolab/)
+Python package for audio file IO using numpy arrays. It supports most audio formats, including wav, aiff, au, flac, ogg, htk. It also supports output to audio device (Mac OS X and Linux only).
+
+[librosa] 
+(https://github.com/bmcfee/librosa/)
+Python package for music and audio analysis. Primary purpose is to implement common tools for low- and high-level signal-based music analysis.
+
+[Echonest Libraries] 
+(http://developer.echonest.com/client_libraries.html)
+An array of music data and services for developers using the Echonest and Spotify APIs.
 
 #Online Tempo Estimation
 [aubio]
