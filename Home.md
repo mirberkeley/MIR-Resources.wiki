@@ -1,6 +1,6 @@
 Welcome to the MIR-Resources wiki!
 
-# MIR Overview
+# MIR Overviews
 [The Big MAT Book: Courseware for Audio & Multimedia Engineering](http://heaveneverywhere.com/TheBigMATBook)
 Course slides, readings and code examples from a 10-week MIR course taught at UCSB by Stephen Travis Pope.
 
@@ -17,7 +17,7 @@ by Casey, M.A. et al
 (http://www.mires.cc/files/MIRES_Roadmap_ver_1.0.0.pdf)
 by Xavier Serra et al.
 
-# MIR Tutorial
+# MIR Tutorials
 [Music Information Retrieval: A Tutorial and Review](https://www.cs.cmu.edu/~pmuthuku/mlsp_page/lectures/Music_retr_tutorial.pdf)
 by Nicola Orio
 
@@ -25,7 +25,7 @@ by Nicola Orio
 (http://www.music.mcgill.ca/~ich/classes/mumt611_06/downie_mir_arist37.pdf)
 By J. Stephen Downie
 
-# MIR WEB HUBs
+# Other MIR Web Hubs
 [Teaching Music Information Retrieval]
 (http://teachingmir.wikispaces.com)
 Centralized resources for teaching Music Information Retrieval
@@ -54,6 +54,15 @@ Python package for music and audio analysis. Primary purpose is to implement com
 [Echonest Libraries] 
 (http://developer.echonest.com/client_libraries.html)
 An array of music data and services for developers using the Echonest and Spotify APIs.
+
+## C/C++
+[libsndfile]
+(http://www.mega-nerd.com/libsndfile/)
+A C library for reading and writing files containing sampled sound (such as MS Windows WAV and the Apple/SGI AIFF format) through one standard library interface.
+
+[MARSYAS]
+(http://marsyas.info/)
+A software framework in C++ for rapid prototyping and experimentation with audio analysis and synthesis with specific emphasis on music signals and Music Information Retrieval. Includes command line tools.
 
 #Online Tempo Estimation
 [aubio]
