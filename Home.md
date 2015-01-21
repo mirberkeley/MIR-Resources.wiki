@@ -1,6 +1,6 @@
 Welcome to the MIR-Resources wiki!
 
-# MIR Overviews
+# MIR Overview
 [The Big MAT Book: Courseware for Audio & Multimedia Engineering](http://heaveneverywhere.com/TheBigMATBook)
 Course slides, readings and code examples from a 10-week MIR course taught at UCSB by Stephen Travis Pope.
 
@@ -33,6 +33,15 @@ Centralized resources for teaching Music Information Retrieval
 [Music Information Retrieval]
 (wiki.schindler.eu.com)
 Collaborative platform and knowledge base.
+
+#Teaching resources
+[Stanford Music 253]
+(http://wiki.ccarh.org/wiki/Music_253)
+Symbolic Musical Information
+
+[Stanford Music 254]
+(http://wiki.ccarh.org/wiki/Music_254)
+Music Query, Analysis, and Style Simulation
 
 #Software Tools
 ##Python
