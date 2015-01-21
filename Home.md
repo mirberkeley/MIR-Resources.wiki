@@ -58,15 +58,15 @@ An array of music data and services for developers using the Echonest and Spotif
 ## C/C++
 [Essentia]
 (http://essentia.upf.edu/)
-Essentia is an open-source C++ library for audio analysis and audio-based music information retrieval released under the Affero GPLv3 license (also available under proprietary license upon request). 
+Open-source C++ library for audio analysis and audio-based music information retrieval released under the Affero GPLv3 license (also available under proprietary license upon request). The library is also wrapped in Python and includes a number of predeﬁned executable extractors for the available music descriptors, which facilitates its use for fast prototyping and allows setting up research experiments very rapidly.
 
 [libsndfile]
 (http://www.mega-nerd.com/libsndfile/)
-A C library for reading and writing files containing sampled sound (such as MS Windows WAV and the Apple/SGI AIFF format) through one standard library interface.
+C library for reading and writing files containing sampled sound (such as MS Windows WAV and the Apple/SGI AIFF format) through one standard library interface.
 
 [MARSYAS]
 (http://marsyas.info/)
-A software framework in C++ for rapid prototyping and experimentation with audio analysis and synthesis with emphasis on music signals and Music Information Retrieval. Includes command line tools.
+Software framework in C++ for rapid prototyping and experimentation with audio analysis and synthesis with emphasis on music signals and Music Information Retrieval. Includes command line tools.
 
 #Tasks
 ##Online Tempo Estimation
