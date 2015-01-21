@@ -56,6 +56,10 @@ Python package for music and audio analysis. Primary purpose is to implement com
 An array of music data and services for developers using the Echonest and Spotify APIs.
 
 ## C/C++
+[Essentia]
+(http://essentia.upf.edu/)
+Essentia is an open-source C++ library for audio analysis and audio-based music information retrieval released under the Affero GPLv3 license (also available under proprietary license upon request). 
+
 [libsndfile]
 (http://www.mega-nerd.com/libsndfile/)
 A C library for reading and writing files containing sampled sound (such as MS Windows WAV and the Apple/SGI AIFF format) through one standard library interface.
