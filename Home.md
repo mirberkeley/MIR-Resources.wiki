@@ -90,3 +90,8 @@ Max external, Python module and Vamp plugin
 (http://smc.inescporto.pt/technologies/ibt/)
 Real-time system for tempo induction and beat tracking (C++)
 Max and PD externals, Sonic Visualizer Vamp plugin
+
+##Music Structure Analysis
+[MSAF]
+(https://github.com/urinieto/msaf)
+Music Structure Analysis Framework written in Python
