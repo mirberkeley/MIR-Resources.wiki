@@ -95,3 +95,12 @@ Max and PD externals, Sonic Visualizer Vamp plugin
 [MSAF]
 (https://github.com/urinieto/msaf)
 Music Structure Analysis Framework written in Python
+
+##Datasets
+http://c4dm.eecs.qmul.ac.uk/rdr/handle/123456789/27
+http://resources.mpi-inf.mpg.de/SMD/SMD_MIDI-Audio-Piano-Music.html
+http://labrosa.ee.columbia.edu/sounds/music/
+http://iwk.mdw.ac.at/goebl/mp3.html
+http://www.cs.huji.ac.il/~shais/alignment/
+https://ccrma.stanford.edu/~jga/ismir2010/ismir2010.html
+http://compmusic.upf.edu/datasets
