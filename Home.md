@@ -97,6 +97,26 @@ Max and PD externals, Sonic Visualizer Vamp plugin
 Music Structure Analysis Framework written in Python
 
 ##Datasets
+[MUSEDATA]
+(http://musedata.stanford.edu/)
+Some good classical midi files, all transcribed by actual musicians
+
+[ABC Sourceforge]
+(http://abc.sourceforge.net/NMD/)
+Similar to the Essen db
+
+[Turkish Makam Section Dataset]
+(http://compmusic.upf.edu/node/234 )
+Collection of Turkish Makam melodies with extensive use of pitch bend for microtonal and non-Western tunings
+
+[Kunst der Fugue]
+(http://www.kunstderfuge.com/)
+Good resource for general-purpose early classical midi transcriptions
+
+[Links to other datasets]
+(http://homes.soic.indiana.edu/donbyrd/MusicTestCollections.HTML)
+Good collection of links to other datasets
+
 http://c4dm.eecs.qmul.ac.uk/rdr/handle/123456789/27
 http://resources.mpi-inf.mpg.de/SMD/SMD_MIDI-Audio-Piano-Music.html
 http://labrosa.ee.columbia.edu/sounds/music/
