@@ -97,6 +97,7 @@ Max and PD externals, Sonic Visualizer Vamp plugin
 Music Structure Analysis Framework written in Python
 
 ##Datasets
+{{plainlist|
 [MUSEDATA]
 (http://musedata.stanford.edu/)
 Some good classical midi files, all transcribed by actual musicians
@@ -125,3 +126,4 @@ http://iwk.mdw.ac.at/goebl/mp3.html
 http://www.cs.huji.ac.il/~shais/alignment/
 https://ccrma.stanford.edu/~jga/ismir2010/ismir2010.html
 http://compmusic.upf.edu/datasets
+}}
