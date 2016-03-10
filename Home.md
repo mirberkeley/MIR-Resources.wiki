@@ -97,14 +97,14 @@ Max and PD externals, Sonic Visualizer Vamp plugin
 Music Structure Analysis Framework written in Python
 
 ##Datasets
-#Music Similarity
 [MagnaTagATune]
 (http://mirg.city.ac.uk/codeapps/the-magnatagatune-dataset)
 Has audio and triplet odd-song-out similarity data
 
 [Million Song Dataset]
-(http://mirg.city.ac.uk/codeapps/casimiraes2013)
-Provides audio features and 30-sec preview clips might also be available.
+(http://labrosa.ee.columbia.edu/millionsong/)
+Provides audio features and 30-sec preview clips might also be available. 
+Similarity information can be found here(http://mirg.city.ac.uk/codeapps/casimiraes2013)
 
 [Meertens Tune Collections]
 (http://www.liederenbank.nl/mtc/)
