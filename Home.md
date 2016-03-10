@@ -97,6 +97,26 @@ Max and PD externals, Sonic Visualizer Vamp plugin
 Music Structure Analysis Framework written in Python
 
 ##Datasets
+#Music Similarity
+[MagnaTagATune]
+(http://mirg.city.ac.uk/codeapps/the-magnatagatune-dataset)
+Has audio and triplet odd-song-out similarity data
+
+[Million Song Dataset]
+(http://mirg.city.ac.uk/codeapps/casimiraes2013)
+Provides audio features and 30-sec preview clips might also be available.
+
+[Meertens Tune Collections]
+(http://www.liederenbank.nl/mtc/)
+Monophonic Dutch folk songs with audio, transcription, meta data, and similarity and motif annotations
+
+[AcousticBrainz]
+(http://acousticbrainz.org)
+Provides audio features of many songs, including songs used in MIREX similarity measure task
+
+[Arunav Sanyal]
+Arunav Sanyal's dataset on melodic similarity, which will be released soon. :)
+
 [MUSEDATA]
 (http://musedata.stanford.edu/)
 Some good classical midi files, all transcribed by actual musicians
