@@ -133,6 +133,10 @@ Collection of Turkish Makam melodies with extensive use of pitch bend for microt
 (http://www.kunstderfuge.com/)
 Good resource for general-purpose early classical midi transcriptions
 
+[IDMT-SMT-Drums]
+(http://www.idmt.fraunhofer.de/en/business_units/smt/drums.html)
+An audio database for drum transcription and source separation
+
 [Links to other datasets]
 (http://homes.soic.indiana.edu/donbyrd/MusicTestCollections.HTML)
 Good collection of links to other datasets
