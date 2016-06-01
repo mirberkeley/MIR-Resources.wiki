@@ -160,6 +160,10 @@ Good resource for general-purpose early classical midi transcriptions
 (http://www.idmt.fraunhofer.de/en/business_units/smt/drums.html)
 An audio database for drum transcription and source separation
 
+[Links MIR related datasets]
+(http://www.audiocontentanalysis.org/data-sets/)
+Excellent list of datasets, including short description about metadata and content.
+
 [Links to other datasets]
 (http://homes.soic.indiana.edu/donbyrd/MusicTestCollections.HTML)
 Good collection of links to other datasets
