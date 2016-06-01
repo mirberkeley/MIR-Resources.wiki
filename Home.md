@@ -100,11 +100,10 @@ Music Structure Analysis Framework written in Python
 [Advanced  Automatic  Mixing  Tools  for  Music]
 (https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/614/PEREZ%20GONZALEZAdvancedAutomatic2010.pdf?sequence=1)
 This thesis presents research on  several  independent  systems  that  when 
-combined together can generate an automatic sound mix out of an unknown set 
+combined  together  can  generate  an  automatic  sound  mix  out  of  an  unknown  set 
 of  multi‐channel  inputs. 
 
-[NEW SONORITIES FOR EARLY JAZZ RECORDINGS USING SOUND
-SOURCE SEPARATION AND AUTOMATIC MIXING TOOLS]
+[New Sonorities for Early Jazz Recordings Using Sound Source Separation and Automatic Mixing Tools]
 (http://ismir2015.uma.es/articles/190_Paper.pdf)
 Framework for automatic mixing of early jazz recordings.
 
