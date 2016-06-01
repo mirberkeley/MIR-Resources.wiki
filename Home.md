@@ -26,6 +26,10 @@ by Nicola Orio
 By J. Stephen Downie
 
 # Other MIR Web Hubs
+[Audio Content Analysis Book]
+(http://www.audiocontentanalysis.org/)
+An Introduction to Audio Content Analysis describes standard approaches to various signal processing tasks required for the design of Music Information Retrieval (MIR) systems.
+
 [Teaching Music Information Retrieval]
 (http://teachingmir.wikispaces.com)
 Centralized resources for teaching Music Information Retrieval
