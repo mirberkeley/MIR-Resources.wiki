@@ -96,6 +96,26 @@ Max and PD externals, Sonic Visualizer Vamp plugin
 (https://github.com/urinieto/msaf)
 Music Structure Analysis Framework written in Python
 
+##Automatic Mixing
+[Advanced  Automatic  Mixing  Tools  for  Music]
+(https://qmro.qmul.ac.uk/xmlui/bitstream/handle/123456789/614/PEREZ%20GONZALEZAdvancedAutomatic2010.pdf?sequence=1)
+This thesis presents research on  several  independent  systems  that  when 
+combined together can generate an automatic sound mix out of an unknown set 
+of  multi‐channel  inputs. 
+
+[NEW SONORITIES FOR EARLY JAZZ RECORDINGS USING SOUND
+SOURCE SEPARATION AND AUTOMATIC MIXING TOOLS]
+(http://ismir2015.uma.es/articles/190_Paper.pdf)
+Framework for automatic mixing of early jazz recordings.
+
+[Computational Modeling and Analysis of Multi-Timbral Musical Instrument Mixtures]
+(https://idea.library.drexel.edu/islandora/object/idea%3A6384)
+Contributions of this work involve training models to predict mixing parameters for multi-channel audio sources and developing new methods to model the component interactions of individual timbres to an overall mixture.
+
+[Josh Reiss's lab from Queen Mary]
+(http://www.eecs.qmul.ac.uk/~josh/publications.htm)
+Extensive research on the topic.
+
 # Datasets
 [MagnaTagATune]
 (http://mirg.city.ac.uk/codeapps/the-magnatagatune-dataset)
